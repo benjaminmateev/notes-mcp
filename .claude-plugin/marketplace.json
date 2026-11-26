@@ -1,0 +1,15 @@
+{
+  "name": "notes-mcp",
+  "owner": {
+    "name": "Ben Mateev",
+    "url": "https://supercharged.sh"
+  },
+  "plugins": [
+    {
+      "name": "notes",
+      "source": "./",
+      "description": "Read, search, create and append to Apple Notes from Claude. No delete. Runs on your Mac."
+    }
+  ],
+  "description": "Read, search, create and append to Apple Notes from Claude. No delete. Runs on your Mac."
+}

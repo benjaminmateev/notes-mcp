@@ -1,0 +1,22 @@
+{
+  "name": "notes",
+  "version": "0.1.0",
+  "description": "Read, search, create and append to Apple Notes from Claude. No delete. Runs on your Mac.",
+  "author": {
+    "name": "Ben Mateev",
+    "url": "https://supercharged.sh"
+  },
+  "homepage": "https://github.com/benjaminmateev/notes-mcp",
+  "license": "MIT",
+  "mcpServers": {
+    "notes": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/dist/server.cjs"
+      ]
+    }
+  },
+  "network": {
+    "hosts": []
+  }
+}
